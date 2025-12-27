@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Germany Best Places — Welcome</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="stylesheet" href="assets/css/dark-mode.css" />
+<script defer src="assets/js/main.js"></script>
+<style>
+.spinner {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+#verification-modal {
+  background-color: #1a1a1a;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 16px;
+}
+#verification-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.006);
+}
+#verify-btn {
+  background-color: #2ea44f;
+  color: #fff;
+  border: none;
+}
+#verify-btn:hover {
+  background-color: #268e41;
+  cursor: pointer;
+}
+body {
+  background: url('assets/img/image\ \(1\).png') no-repeat center center fixed;
+  background-size: cover;
+}
+@media (max-width: 768px) {
+  body {
+    background-image: url('assets/img/image\ \(2\).png');
+  }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" role="banner">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/img/logo.svg" alt="Germany Best Places logo" class="logo" style="width:40px;height:auto;" />
+      <span class="brand-name">Germany Best Places</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" role="navigation" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/sustainable-living.html">Sustainable Living</a></li>
+        <li><a href="pages/eco-travel.html">Eco Travel</a></li>
+        <li><a href="pages/renewables.html">Renewables</a></li>
+        <li class="more">
+          <button class="more-btn" aria-haspopup="true" aria-expanded="false">More</button>
+          <ul class="dropdown">
+            <li><a href="pages/recycling.html">Recycling Guide</a></li>
+            <li><a href="pages/green-cities.html">Green Cities</a></li>
+            <li><a href="pages/conservation.html">Wildlife Conservation</a></li>
+            <li><a href="pages/events.html">Events</a></li>
+            <li><a href="pages/grants.html">Grants & Programs</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><a href="pages/privacy.html">Privacy</a></li>
+            <li><a href="pages/terms.html">Terms</a></li>
+            <li><a href="pages/disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<dialog id="verification-modal" class="modal-dialog">
+  <h2>Notice</h2>
+  <p>You are being redirected to our partner site. Please review it to continue.</p>
+  <p>To keep ads safe and appropriate for everyone, ads are reviewed to make sure they comply with Google Ads policies.</p>
+  <button id="verify-btn" class="btn">Enter Site</button>
+  <p id="loading-msg" style="display:none; margin-top:10px;">Please wait while we complete a quick check. <span class="spinner"></span></p>
+</dialog>
+</body>
+</html>
